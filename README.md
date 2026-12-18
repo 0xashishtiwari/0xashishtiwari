@@ -118,17 +118,19 @@ My interests lie in backend engineering, scalable systems, developer tools, and 
 
 </div>
 
+
 ---
 
 ## Contribution Activity
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=0xashishtiwari&theme=tokyo-night&hide_border=true&radius=12" width="100%" alt="Contribution graph"/>
+<img src="https://raw.githubusercontent.com/0xashishtiwari/0xashishtiwari/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake" width="100%"/>
 
 </div>
 
 ---
+
 
 ## Connect With Me
 
