@@ -112,7 +112,7 @@ A production-deployed platform that routes user requests to specialized AI agent
 
 <div align="center">
 
-<img src="https://leetcard.jacoblin.cool/1xashishtiwarii?theme=dark&font=JetBrains%20Mono&ext=contest" width="500" alt="LeetCode stats"/>
+<img src="https://leetcard.jacoblin.cool/1xashishtiwari?theme=dark&font=JetBrains%20Mono&ext=contest" width="500" alt="LeetCode stats"/>
 
 <br/><br/>
 
